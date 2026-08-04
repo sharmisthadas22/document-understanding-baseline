@@ -6,11 +6,12 @@ Baseline implementation of an AI-powered document understanding system.
 
 ## Features
 
-- Document upload
-- OCR
+- Document loading
 - Text extraction
-- Basic question answering
-- Modular backend
+- Basic preprocessing
+- Embedding generation
+- Retrieval pipeline
+- Future OCR integration
 
 ## Tech Stack
 

@@ -1,0 +1,25 @@
+{
+  "name": "document-understanding-baseline",
+  "version": "1.0.0",
+  "description": "Baseline implementation of an AI-powered document understanding system.",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs",
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sharmisthadas22/document-understanding-baseline.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/sharmisthadas22/document-understanding-baseline/issues"
+  },
+  "homepage": "https://github.com/sharmisthadas22/document-understanding-baseline#readme"
+}
